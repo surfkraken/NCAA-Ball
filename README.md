@@ -6,7 +6,7 @@ Men’s NCAA Division I basketball for Apple Shortcuts, created by 🐙SurfKrake
 
 ## Install
 
-[Download NCAA Courtside (version 1.2, build 127)](https://www.icloud.com/shortcuts/f1cb7ca44df04b5f9ed21469685871e2)
+[Download NCAA Courtside (version 1.2, build 127)](https://www.icloud.com/shortcuts/e29fafd0073346bb9708f1b3d6ffedba)
 
 ## Features
 
