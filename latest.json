@@ -1,6 +1,6 @@
 {
   "version": 1.2,
-  "build": 120,
-  "url": "",
-  "release_notes": "Full-screen game and conference reports, day-by-day weekly navigation, original basketball menu artwork, and build-number update checking."
+  "build": 127,
+  "url": "https://www.icloud.com/shortcuts/f1cb7ca44df04b5f9ed21469685871e2",
+  "release_notes": "NCAA Courtside adds national rankings (AP Top 25, Coaches Poll and current-season NET), team and conference logos in PDF reports, data timestamps and refresh guidance, a compact Settings submenu, and automatic build-number updates."
 }
